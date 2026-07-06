@@ -1,0 +1,6 @@
+interface:
+  display_name: "Fluent CFD"
+  short_description: "Automate ANSYS Fluent journal CFD workflows"
+  default_prompt: "Use $fluent-cfd to prepare, run, and verify an ANSYS Fluent CFD journal workflow."
+policy:
+  allow_implicit_invocation: true
